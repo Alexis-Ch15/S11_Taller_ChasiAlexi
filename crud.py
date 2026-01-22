@@ -24,6 +24,7 @@ def editarNota(notas,titulo):
 def eliminarNota(notas,titulo):
     if titulo in notas:
         del notas[titulo]
+        print("La materia se ha eliminado exitosamente.")
     else:
         print("La materia no esta registrada")
 
@@ -62,3 +63,4 @@ def menuNotas():
             case _:
                 print("Opcion incorrecta")
 menuNotas()
+
